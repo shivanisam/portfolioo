@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="title">
+  <title id="title">AgentBreaker safe AI security game illustration</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#171a27"/>
+      <stop offset="1" stop-color="#292344"/>
+    </linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#bca6ff"/>
+      <stop offset="1" stop-color="#8968ed"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="650" fill="url(#bg)"/>
+  <circle cx="1010" cy="87" r="180" fill="#7964c7" opacity=".12"/>
+  <circle cx="140" cy="615" r="210" fill="#f27748" opacity=".08"/>
+  <rect x="71" y="57" width="1058" height="536" rx="25" fill="#202333" stroke="#46435d" stroke-width="3"/>
+  <rect x="71" y="57" width="1058" height="70" rx="25" fill="#2c2d40"/>
+  <path d="M71 103h1058" stroke="#46435d" stroke-width="2"/>
+  <circle cx="111" cy="91" r="8" fill="#f27c77"/>
+  <circle cx="139" cy="91" r="8" fill="#edc16c"/>
+  <circle cx="167" cy="91" r="8" fill="#72c99b"/>
+  <text x="218" y="99" fill="#f6f3ff" font-family="Arial,sans-serif" font-size="22" font-weight="700">AGENTBREAKER</text>
+  <rect x="102" y="159" width="696" height="389" rx="18" fill="#171a27" stroke="#414159" stroke-width="2"/>
+  <text x="137" y="204" fill="#c6bfdc" font-family="Arial,sans-serif" font-size="18" font-weight="700">SIMULATION LOG</text>
+  <g font-family="monospace" font-size="17">
+    <text x="137" y="254" fill="#a397c9">&gt;</text><text x="162" y="254" fill="#e8e4f2">Loading sandboxed agent...</text>
+    <text x="137" y="299" fill="#a397c9">&gt;</text><text x="162" y="299" fill="#e8e4f2">Untrusted input detected</text>
+    <text x="137" y="344" fill="#a397c9">&gt;</text><text x="162" y="344" fill="#e8e4f2">Policy check: blocked safely</text>
+    <text x="137" y="389" fill="#a397c9">&gt;</text><text x="162" y="389" fill="#8bd4a8">Simulation complete</text>
+  </g>
+  <rect x="137" y="432" width="593" height="69" rx="12" fill="#28273a"/>
+  <circle cx="168" cy="467" r="8" fill="#77d49e"/>
+  <text x="191" y="474" fill="#d4d0e1" font-family="Arial,sans-serif" font-size="17">No player input is executed</text>
+  <rect x="833" y="159" width="259" height="389" rx="18" fill="#27273a" stroke="#46435d" stroke-width="2"/>
+  <path d="M963 214l76 28v58c0 59-42 97-76 112-34-15-76-53-76-112v-58z" fill="url(#violet)" opacity=".96"/>
+  <path d="M930 295l23 24 45-52" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="12"/>
+  <text x="963" y="447" text-anchor="middle" fill="#f6f3ff" font-family="Arial,sans-serif" font-size="19" font-weight="700">DEFENSE ACTIVE</text>
+  <text x="963" y="480" text-anchor="middle" fill="#b5b0c9" font-family="Arial,sans-serif" font-size="15">5 agents · safe test mode</text>
+</svg>

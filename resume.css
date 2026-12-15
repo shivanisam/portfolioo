@@ -1,0 +1,49 @@
+:root {
+  color: #20242a;
+  background: #eef0f3;
+  font: 10.5pt/1.35 Arial, Helvetica, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; padding: 28px 16px; }
+a { color: inherit; text-decoration: none; }
+.toolbar { width: min(8.5in, 100%); margin: 0 auto 14px; display: flex; justify-content: space-between; align-items: center; }
+.toolbar a { font-weight: 700; }
+.toolbar button { border: 0; border-radius: 6px; background: #252a32; color: white; padding: 10px 14px; font: inherit; font-weight: 700; cursor: pointer; }
+.resume-page { width: min(8.5in, 100%); min-height: 11in; margin: auto; padding: .55in .65in; background: #fff; box-shadow: 0 8px 32px #1e293b1c; }
+.resume-header { text-align: center; border-bottom: 2px solid #20242a; padding-bottom: 10px; margin-bottom: 13px; }
+.resume-header h1 { margin: 0 0 5px; font-size: 23pt; line-height: 1.1; }
+.resume-header p { margin: 3px 0; font-size: 9.5pt; }
+.resume-header span { padding: 0 5px; color: #727983; }
+section { margin-top: 12px; }
+section h2 { margin: 0 0 7px; padding-bottom: 3px; border-bottom: 1px solid #7d858e; text-transform: uppercase; font-size: 12pt; letter-spacing: .06em; }
+h3, p { margin-top: 0; }
+.entry-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.entry-heading h3, .entry-heading p { margin: 0; }
+.entry-heading h3 { font-size: 10.5pt; }
+.entry-heading > span, .entry-heading > strong { flex: 0 0 auto; text-align: right; font-size: 9.5pt; }
+.subheading { font-size: 9.8pt; font-style: italic; margin-top: 2px; }
+.subheading strong { font-style: normal; }
+.detail { margin: 5px 0 0; }
+.entry { margin-top: 9px; break-inside: avoid; }
+ul { margin: 4px 0 0; padding-left: 18px; }
+li { margin: 2px 0; }
+.tech { font-size: 9pt; font-weight: 400; }
+.skills { display: grid; grid-template-columns: 1.2in 1fr; gap: 3px 8px; margin: 0; }
+.skills dt { font-weight: 700; }
+.skills dd { margin: 0; }
+@media print {
+  :root { background: white; font-size: 9.5pt; }
+  body { padding: 0; }
+  .toolbar { display: none; }
+  .resume-page { width: auto; min-height: 0; padding: 0; box-shadow: none; }
+  a { text-decoration: none; }
+  section, .entry { break-inside: avoid; }
+  @page { size: letter; margin: .45in .55in; }
+}
+@media (max-width: 680px) {
+  .resume-page { padding: 24px 18px; }
+  .entry-heading { align-items: flex-start; }
+  .entry-heading > span, .entry-heading > strong { font-size: 8.5pt; }
+  .skills { grid-template-columns: 1fr; gap: 1px; }
+  .skills dd { margin-bottom: 5px; }
+}

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="title">
+  <title id="title">ServiceNow navigation search interface illustration</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f2f5fa"/>
+      <stop offset="1" stop-color="#e6ebf4"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#69c8aa"/>
+      <stop offset="1" stop-color="#3e9d8b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="650" fill="url(#bg)"/>
+  <rect x="72" y="55" width="1056" height="540" rx="28" fill="#fff" stroke="#dfe4e8" stroke-width="3"/>
+  <rect x="72" y="55" width="220" height="540" rx="28" fill="#26354a"/>
+  <path d="M264 55v540" stroke="#26354a" stroke-width="56"/>
+  <circle cx="130" cy="111" r="24" fill="url(#accent)"/>
+  <path d="M118 111h24m-12-12v24" stroke="#fff" stroke-linecap="round" stroke-width="5"/>
+  <text x="169" y="120" fill="#fff" font-family="Arial,sans-serif" font-size="21" font-weight="700">SERVICE PORTAL</text>
+  <text x="111" y="190" fill="#8fe0c8" font-family="Arial,sans-serif" font-size="16" font-weight="700">NAVIGATION</text>
+  <g fill="#c2ccd8" font-family="Arial,sans-serif" font-size="17">
+    <text x="111" y="244">My Work</text>
+    <text x="111" y="293">Workspaces</text>
+    <text x="111" y="342">Analytics</text>
+    <text x="111" y="391">Administration</text>
+  </g>
+  <text x="340" y="123" fill="#26354a" font-family="Arial,sans-serif" font-size="32" font-weight="700">Find a navigation module</text>
+  <text x="340" y="157" fill="#7b8389" font-family="Arial,sans-serif" font-size="17">Generative AI search · metadata-grounded results</text>
+  <rect x="340" y="192" width="748" height="82" rx="16" fill="#fff" stroke="#d9e1e9" stroke-width="3"/>
+  <circle cx="378" cy="232" r="13" fill="none" stroke="#708092" stroke-width="4"/>
+  <path d="m388 242 10 10" stroke="#708092" stroke-linecap="round" stroke-width="4"/>
+  <text x="419" y="239" fill="#39495b" font-family="Arial,sans-serif" font-size="21">workspce analytcs</text>
+  <rect x="914" y="211" width="145" height="42" rx="21" fill="#e9f7f2"/>
+  <text x="940" y="238" fill="#36866f" font-family="Arial,sans-serif" font-size="15" font-weight="700">AI SEARCH</text>
+  <rect x="340" y="296" width="748" height="255" rx="16" fill="#fbfcfd" stroke="#e1e6eb" stroke-width="2"/>
+  <text x="369" y="338" fill="#26354a" font-family="Arial,sans-serif" font-size="21" font-weight="700">Closest matching modules</text>
+  <rect x="366" y="361" width="694" height="74" rx="12" fill="#eef8f4" stroke="#cfe9df" stroke-width="2"/>
+  <circle cx="397" cy="398" r="12" fill="url(#accent)"/>
+  <path d="m391 398 4 4 8-9" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  <text x="424" y="393" fill="#26354a" font-family="Arial,sans-serif" font-size="18" font-weight="700">Workspace Analytics</text>
+  <text x="424" y="417" fill="#76818b" font-family="Arial,sans-serif" font-size="14">Best match · query corrected from “workspce analytcs”</text>
+  <rect x="978" y="381" width="57" height="32" rx="16" fill="#d9f0e7"/>
+  <text x="989" y="402" fill="#36866f" font-family="Arial,sans-serif" font-size="13" font-weight="700">96%</text>
+  <path d="M368 455h690" stroke="#e5e9ed" stroke-width="2"/>
+  <circle cx="397" cy="493" r="10" fill="#d6dde5"/>
+  <text x="424" y="500" fill="#39495b" font-family="Arial,sans-serif" font-size="17">Workspace Administration</text>
+  <text x="424" y="526" fill="#87919a" font-family="Arial,sans-serif" font-size="14">Related result</text>
+</svg>

@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Resume of Shivani Naikoti, Software Developer." />
+    <title>Shivani Naikoti | Resume</title>
+    <link rel="stylesheet" href="resume.css" />
+  </head>
+  <body>
+    <div class="toolbar">
+      <a href="index.html">← Portfolio</a>
+      <button onclick="window.print()">Print / Save as PDF</button>
+    </div>
+    <main class="resume-page">
+      <header class="resume-header">
+        <h1>Shivani Naikoti</h1>
+        <p>
+          San José, CA <span>|</span>
+          <a href="tel:+16693881590">+1 669-388-1590</a> <span>|</span>
+          <a href="mailto:shivaninaikoti7@gmail.com">shivaninaikoti7@gmail.com</a>
+        </p>
+        <p>
+          <a href="https://linkedin.com/in/shivaninaikoti">linkedin.com/in/shivaninaikoti</a>
+          <span>|</span>
+          <a href="https://github.com/shivanisam">github.com/shivanisam</a>
+        </p>
+      </header>
+
+      <section>
+        <h2>Education</h2>
+        <div class="entry-heading">
+          <h3>San José State University</h3>
+          <span>San Jose, CA</span>
+        </div>
+        <div class="entry-heading subheading">
+          <p>Master of Science in Software Engineering</p>
+          <span>Aug 2026 – Expected May 2028</span>
+        </div>
+        <p class="detail"><strong>Coursework:</strong> Data Structures and Algorithms, Distributed Systems, Object-Oriented Programming, Machine Learning</p>
+      </section>
+
+      <section>
+        <h2>Work Experience</h2>
+        <article class="entry">
+          <div class="entry-heading">
+            <h3>CBRE Digital &amp; Technology</h3>
+            <span>Feb 2024 – Jul 2026</span>
+          </div>
+          <div class="entry-heading subheading">
+            <p>Software Developer</p>
+            <strong>Rising Star Award (2025)</strong>
+          </div>
+          <ul>
+            <li>Architected CBRE Smart Search, an LLM-powered natural-language-to-SQL assistant for the Pulse platform using metadata-driven prompting with the Claude API over Amazon DynamoDB, improving retrieval speed by 50% and eliminating the need for users to write queries.</li>
+            <li>Implemented a validation layer that verifies AI-generated queries and catches incorrect ones before execution, improving the correctness and reliability of the AI feature.</li>
+            <li>Designed, built, and operated 15+ scalable RESTful microservices in Java and Spring Boot for the Pulse platform’s forms, tenants, and leases modules, reducing end-user data retrieval times by 25%.</li>
+            <li>Deployed services on AWS (EC2, S3, IAM, DynamoDB, Bedrock); monitored with Datadog and CloudWatch logs, diagnosing and resolving production issues.</li>
+            <li>Built CI/CD pipelines with GitHub Actions and JUnit unit and integration tests (99% coverage), reducing release cycle time by 30%.</li>
+            <li>Gathered requirements with stakeholders, joined code reviews, documented architecture decisions, and led onboarding for new engineers; presented monthly JIRA and Tableau dashboards that drove prioritized improvements.</li>
+          </ul>
+        </article>
+        <article class="entry">
+          <div class="entry-heading">
+            <h3>Evolvus Solutions</h3>
+            <span>Oct 2023 – Feb 2024</span>
+          </div>
+          <p class="subheading">Software Developer Intern</p>
+          <ul>
+            <li>Architected and shipped a generative AI chatbot using LangChain, OpenAI, and Docker, integrated into Azure DevOps CI/CD pipelines to give employees instant answers from company documentation, cutting document search time by 30%.</li>
+          </ul>
+        </article>
+        <article class="entry">
+          <div class="entry-heading">
+            <h3>ServiceNow</h3>
+            <span>May 2023 – Jul 2023</span>
+          </div>
+          <div class="entry-heading subheading">
+            <p>Software Developer Intern</p>
+            <strong>Winner, UTG Hackathon (team of 5)</strong>
+          </div>
+          <ul>
+            <li>Implemented robust Generative AI search across ServiceNow navigation modules; designed a metadata-grounded prompt to map misspelled queries to the closest module.</li>
+            <li>Developed a Gen AI-powered natural language query (NLQ) filtering feature for presentational lists in configurable workspaces, using the Generative AI plugin to convert free-text input into list filter conditions, replacing slow field-operator-value filtering for complex queries.</li>
+            <li>Built the NLQ search bar as a custom UI Builder component on the Seismic framework, implementing action handlers, event handlers, and event mappings, and integrated it with the List component and condition builder so generated filters populate and apply to the list.</li>
+            <li>Implemented data brokers, client scripts, and client states, plus a Scripted REST API and Script Includes, to send HTTP requests from the UI Builder page to the Gen AI service and return filter results to the UI.</li>
+            <li>Cloned the CSM/FSM workspace page and sideloaded the NLQ demo page into it; resolved component-to-script integration issues and demoed end to end to mentors and manager.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section>
+        <h2>Projects</h2>
+        <article class="entry">
+          <div class="entry-heading">
+            <h3>Property Guardian <span class="tech">| Palantir AIP, Foundry, Angular</span></h3>
+            <strong>CBRE Innovate 2026 · Top 3 finalist of 160 teams</strong>
+          </div>
+          <ul>
+            <li>With a team of 6, built a full-stack agentic AI risk orchestrator on Palantir AIP and Foundry that coordinates 5 specialized agents to predict property failures and turn thousands of alerts into prioritized actions.</li>
+            <li>Engineered Foundry ETL pipelines from 5 data sources into 10+ clean datasets and a typed Ontology data model that grounds agent reasoning; shipped an Angular dashboard with live alerts and approve/dismiss workflows.</li>
+          </ul>
+        </article>
+        <article class="entry">
+          <div class="entry-heading">
+            <h3>AgentBreaker: AI Security Game <span class="tech">| Python, FastAPI, pytest</span></h3>
+            <strong>6th Prize · Snyk × AWS × Guild.ai Hackathon</strong>
+          </div>
+          <ul>
+            <li>Built a browser game with 5 vulnerable AI agents demonstrating prompt injection, MCP tool poisoning, and command injection, using deterministic simulations so no player input is ever executed.</li>
+            <li>Built with AI coding assistants and reviewed and verified with 21 automated pytest tests; hardened to a 10/10 on Snyk’s scorer (0 code issues, 0 vulnerable dependency paths) with CSP headers and per-IP rate limiting.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section>
+        <h2>Technical Skills</h2>
+        <dl class="skills">
+          <dt>Languages</dt><dd>Python, Java, JavaScript, TypeScript, Go, C++, SQL, HTML/CSS</dd>
+          <dt>Full-Stack &amp; Backend</dt><dd>Spring Boot, FastAPI, Angular, REST APIs, Microservices, UI Builder, SQL/NoSQL, Data Modeling</dd>
+          <dt>Computer Science</dt><dd>Data Structures &amp; Algorithms, Distributed Systems, System Design, OOP</dd>
+          <dt>Cloud &amp; DevOps</dt><dd>AWS (EC2, S3, IAM, DynamoDB, Bedrock), Azure, GCP, Docker, GitHub Actions, Azure DevOps, CI/CD, Linux/CLI, Git, Datadog</dd>
+          <dt>Testing &amp; Quality</dt><dd>JUnit, pytest, Postman, Code Reviews, Snyk, Secure Coding, Monitoring &amp; Troubleshooting, Agile, JIRA</dd>
+          <dt>AI/ML</dt><dd>AI-Assisted Development (Claude Code, Cursor, GitHub Copilot), LLM APIs (Claude, OpenAI), LangChain, Ollama, vLLM, Prompt Engineering, Machine Learning</dd>
+        </dl>
+      </section>
+    </main>
+  </body>
+</html>

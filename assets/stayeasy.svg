@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="title">
+  <title id="title">StayEasy vacation rental app illustration</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f7f5f0"/>
+      <stop offset="1" stop-color="#e9f0ee"/>
+    </linearGradient>
+    <linearGradient id="home" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f7c58d"/>
+      <stop offset="1" stop-color="#df8b60"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="650" fill="url(#bg)"/>
+  <rect x="72" y="55" width="1056" height="540" rx="28" fill="#fff" stroke="#e2e4e6" stroke-width="3"/>
+  <rect x="72" y="55" width="220" height="540" rx="28" fill="#263832"/>
+  <path d="M264 55v540" stroke="#263832" stroke-width="56"/>
+  <circle cx="130" cy="111" r="24" fill="#ee965f"/>
+  <path d="m117 112 13-12 13 12v13h-9v-9h-8v9h-9z" fill="#fff"/>
+  <text x="169" y="120" fill="#fff" font-family="Arial,sans-serif" font-size="23" font-weight="700">STAYEASY</text>
+  <text x="111" y="190" fill="#ffc28f" font-family="Arial,sans-serif" font-size="16" font-weight="700">HOST TOOLS</text>
+  <g fill="#c4d0ca" font-family="Arial,sans-serif" font-size="17">
+    <text x="111" y="244">My listings</text>
+    <text x="111" y="293">Availability</text>
+    <text x="111" y="342">Bookings</text>
+    <text x="111" y="391">Analytics</text>
+  </g>
+  <text x="340" y="123" fill="#263832" font-family="Arial,sans-serif" font-size="32" font-weight="700">Host dashboard</text>
+  <text x="340" y="157" fill="#7a8781" font-family="Arial,sans-serif" font-size="17">Manage your stays in one place</text>
+  <rect x="340" y="190" width="450" height="130" rx="16" fill="#f7f9f7" stroke="#e0e8e3" stroke-width="2"/>
+  <rect x="362" y="211" width="126" height="88" rx="12" fill="url(#home)"/>
+  <path d="m379 250 46-31 45 31v34h-31v-22h-27v22h-33z" fill="#fff" opacity=".92"/>
+  <text x="510" y="237" fill="#6d7973" font-family="Arial,sans-serif" font-size="16">ACTIVE LISTINGS</text>
+  <text x="510" y="283" fill="#263832" font-family="Arial,sans-serif" font-size="34" font-weight="700">12 homes</text>
+  <rect x="810" y="190" width="278" height="130" rx="16" fill="#fff8f1" stroke="#f2d5bf" stroke-width="2"/>
+  <text x="837" y="229" fill="#737b82" font-family="Arial,sans-serif" font-size="16">UPCOMING STAYS</text>
+  <text x="837" y="282" fill="#263832" font-family="Arial,sans-serif" font-size="31" font-weight="700">8 bookings</text>
+  <rect x="340" y="348" width="748" height="203" rx="16" fill="#fff" stroke="#e5e6e8" stroke-width="2"/>
+  <text x="367" y="389" fill="#263832" font-family="Arial,sans-serif" font-size="21" font-weight="700">Host analytics · bookings by area</text>
+  <path d="M382 510h665M405 490l99-44 98 19 102-66 96 24 99-56 104 18" fill="none" stroke="#4e9a78" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+  <g fill="#ee965f">
+    <circle cx="405" cy="490" r="7"/><circle cx="504" cy="446" r="7"/><circle cx="602" cy="465" r="7"/>
+    <circle cx="704" cy="399" r="7"/><circle cx="800" cy="423" r="7"/><circle cx="899" cy="367" r="7"/><circle cx="1003" cy="385" r="7"/>
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="title">
+  <title id="title">SupportForge local AI support console illustration</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f4f6f7"/>
+      <stop offset="1" stop-color="#e6ebef"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ff9b55"/>
+      <stop offset="1" stop-color="#f46a24"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="650" fill="url(#bg)"/>
+  <rect x="72" y="55" width="1056" height="540" rx="28" fill="#fff" stroke="#dfe4e8" stroke-width="3"/>
+  <rect x="72" y="55" width="220" height="540" rx="28" fill="#222a35"/>
+  <path d="M264 55v540" stroke="#222a35" stroke-width="56"/>
+  <circle cx="130" cy="111" r="24" fill="url(#orange)"/>
+  <path d="M118 111h24m-12-12v24" stroke="#fff" stroke-linecap="round" stroke-width="5"/>
+  <text x="169" y="120" fill="#fff" font-family="Arial,sans-serif" font-size="21" font-weight="700">SUPPORTFORGE</text>
+  <text x="111" y="190" fill="#ffb57d" font-family="Arial,sans-serif" font-size="16" font-weight="700">CASE LAB</text>
+  <g fill="#c1c8d0" font-family="Arial,sans-serif" font-size="17">
+    <text x="111" y="244">Case overview</text>
+    <text x="111" y="293">Evidence audit</text>
+    <text x="111" y="342">Investigation</text>
+    <text x="111" y="391">NVIDIA corpus</text>
+  </g>
+  <text x="340" y="123" fill="#252a30" font-family="Arial,sans-serif" font-size="32" font-weight="700">Evidence-backed investigation</text>
+  <text x="340" y="157" fill="#7b8389" font-family="Arial,sans-serif" font-size="17">Local support workflow · CASE-1042</text>
+  <rect x="340" y="190" width="450" height="130" rx="16" fill="#fff8f1" stroke="#f2d5bf" stroke-width="2"/>
+  <text x="366" y="229" fill="#737b82" font-family="Arial,sans-serif" font-size="16">EVIDENCE AUDIT</text>
+  <text x="366" y="278" fill="#252a30" font-family="Arial,sans-serif" font-size="30" font-weight="700">4 signals checked</text>
+  <circle cx="739" cy="255" r="22" fill="#ffe1cd"/>
+  <path d="m728 255 8 8 15-18" fill="none" stroke="#ed6e2d" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+  <rect x="810" y="190" width="278" height="130" rx="16" fill="#f3f8f5" stroke="#d8e9de" stroke-width="2"/>
+  <text x="837" y="229" fill="#737b82" font-family="Arial,sans-serif" font-size="16">RUNTIME</text>
+  <circle cx="850" cy="274" r="8" fill="#58a77b"/>
+  <text x="871" y="281" fill="#252a30" font-family="Arial,sans-serif" font-size="19" font-weight="700">Local model online</text>
+  <rect x="340" y="348" width="748" height="203" rx="16" fill="#fff" stroke="#e5e6e8" stroke-width="2"/>
+  <text x="367" y="389" fill="#252a30" font-family="Arial,sans-serif" font-size="21" font-weight="700">Investigation handoff</text>
+  <g font-family="Arial,sans-serif">
+    <circle cx="382" cy="437" r="10" fill="#f27a37"/>
+    <text x="409" y="443" fill="#33383d" font-size="17" font-weight="700">Timeline linked to source logs</text>
+    <path d="M367 466h694" stroke="#eceeef" stroke-width="2"/>
+    <circle cx="382" cy="504" r="10" fill="#58a77b"/>
+    <text x="409" y="510" fill="#33383d" font-size="17" font-weight="700">Security controls active · secrets redacted</text>
+  </g>
+</svg>
